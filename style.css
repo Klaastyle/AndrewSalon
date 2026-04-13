@@ -1,0 +1,42 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fafafa;
+}
+
+.header {
+    padding: 20px 16px;
+    background: #333;
+    color: #f1f1f1;
+    text-align: center;
+    transition: background 0.3s, box-shadow 0.3s; /* Transición suave cuando cambia de estado */
+    z-index: 1000;
+}
+
+/* El contenido necesita un padding para no quedar oculto bajo el header cuando este se vuelve fixed */
+.contenido {
+    padding: 16px;
+    margin-top: 0px; 
+}
+
+/* 
+ * Esta clase "sticky" será agregada y quitada dinámicamente mediante JavaScript
+ * cuando el usuario haga scroll en la página.
+ */
+.sticky {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    /* Opcional: darle un pequeño efecto visual distinto al estar pegado */
+    background: #111;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+/*
+ * Cuando el header tiene position: fixed, sale del flujo del documento.
+ * Para evitar que el contenido salte bruscamente hacia arriba, 
+ * le agregamos un margen superior temporal (dependiendo de la altura del header).
+ */
+.sticky + .contenido {
+    padding-top: 80px; /* Este valor debería ser similar a la altura original de .header */
+}
