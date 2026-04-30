@@ -1,13 +1,16 @@
 :root {
     --bg-color: #070706;
-    --panel-color: #11110f;
-    --panel-soft: rgba(255, 255, 255, 0.055);
-    --text-color: #f5f1e8;
-    --muted-color: #b5ada0;
-    --accent-color: #c8a64b;
-    --accent-strong: #e2c96a;
-    --line-color: rgba(245, 241, 232, 0.14);
-    --cool-color: #8eb8b0;
+    --panel-color: #11100d;
+    --panel-soft: rgba(255, 255, 255, 0.06);
+    --text-color: #f6f2e8;
+    --muted-color: #b8aea0;
+    --accent-color: #d8c36a;
+    --accent-strong: #f0dc82;
+    --line-color: rgba(216, 195, 106, 0.18);
+    --cool-color: #d8cfc0;
+    --wood-color: #b9824e;
+    --wood-dark: #6f472b;
+    --marble-color: #fff8ec;
 }
 
 * {
@@ -23,8 +26,8 @@ html {
 body {
     font-family: 'Inter', Arial, sans-serif;
     background:
-        radial-gradient(circle at 80% 8%, rgba(142, 184, 176, 0.12), transparent 30rem),
-        radial-gradient(circle at 12% 22%, rgba(226, 201, 106, 0.08), transparent 28rem),
+        radial-gradient(circle at 80% 8%, rgba(216, 195, 106, 0.12), transparent 30rem),
+        radial-gradient(circle at 12% 22%, rgba(185, 130, 78, 0.13), transparent 28rem),
         var(--bg-color);
     color: var(--text-color);
     line-height: 1.6;
@@ -80,11 +83,21 @@ button:focus-visible {
 }
 
 .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
     font-weight: 800;
     letter-spacing: 2px;
     font-size: 1rem;
     color: var(--accent-strong);
     text-decoration: none;
+}
+
+.logo img {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px rgba(246, 242, 232, 0.12), 0 10px 24px rgba(0, 0, 0, 0.28);
 }
 
 .site-nav ul {
@@ -292,12 +305,12 @@ button:focus-visible {
 
 .booksy-logo {
     color: #10100e !important;
-    background: #e5f15c;
+    background: #dde86a;
 }
 
 .google-logo {
     color: #1f1f1f !important;
-    background: #f5f1e8;
+    background: var(--marble-color);
 }
 
 .stat-stars {
@@ -305,7 +318,7 @@ button:focus-visible {
     margin: 7px 0 4px;
     color: var(--accent-strong) !important;
     letter-spacing: 0.06em;
-    text-shadow: 0 0 18px rgba(226, 201, 106, 0.28);
+    text-shadow: 0 0 18px rgba(216, 195, 106, 0.28);
 }
 
 .cta-button,
@@ -357,7 +370,7 @@ button:focus-visible {
     padding: 24px;
     position: relative;
     z-index: 3;
-    border: 1px solid rgba(245, 241, 232, 0.16);
+    border: 1px solid rgba(246, 242, 232, 0.16);
     border-radius: 8px;
     background: rgba(17, 17, 15, 0.82);
     backdrop-filter: blur(26px);
@@ -382,7 +395,7 @@ button:focus-visible {
 
 .section-band {
     background:
-        linear-gradient(135deg, rgba(255, 255, 255, 0.025), rgba(142, 184, 176, 0.04)),
+        linear-gradient(135deg, rgba(255, 255, 255, 0.025), rgba(185, 130, 78, 0.06)),
         #0c0c0a;
 }
 
@@ -447,7 +460,7 @@ button:focus-visible {
 .faq article:hover {
     transform: translateY(-4px);
     background: #171713;
-    border-color: rgba(226, 201, 106, 0.4);
+    border-color: rgba(216, 195, 106, 0.4);
 }
 
 .price,
@@ -488,7 +501,7 @@ button:focus-visible {
     margin-top: auto;
     color: var(--accent-strong);
     font-weight: 800;
-    text-decoration-color: rgba(226, 201, 106, 0.4);
+    text-decoration-color: rgba(216, 195, 106, 0.4);
     text-underline-offset: 6px;
 }
 
@@ -529,7 +542,7 @@ button:focus-visible {
     align-items: flex-end;
     min-width: 0;
     background:
-        radial-gradient(circle at 78% 26%, rgba(226, 201, 106, 0.13), transparent 28%),
+        radial-gradient(circle at 78% 26%, rgba(216, 195, 106, 0.16), transparent 28%),
         linear-gradient(135deg, rgba(7, 7, 6, 0.96), rgba(17, 17, 15, 0.9));
 }
 
@@ -604,7 +617,7 @@ button:focus-visible {
     inset: 0;
     pointer-events: none;
     background:
-        radial-gradient(circle at 78% 30%, rgba(226, 201, 106, 0.22), transparent 32%),
+        radial-gradient(circle at 78% 30%, rgba(216, 195, 106, 0.22), transparent 32%),
         linear-gradient(90deg, rgba(7, 7, 6, 0.8), transparent 55%, rgba(7, 7, 6, 0.42));
 }
 
@@ -615,7 +628,7 @@ button:focus-visible {
     z-index: 2;
     max-width: 420px;
     padding: 22px;
-    border: 1px solid rgba(245, 241, 232, 0.14);
+    border: 1px solid rgba(246, 242, 232, 0.14);
     border-radius: 8px;
     background: rgba(7, 7, 6, 0.62);
     backdrop-filter: blur(24px);
@@ -664,7 +677,7 @@ button:focus-visible {
 
 .team-photo {
     overflow: hidden;
-    background: radial-gradient(circle at center, rgba(226, 201, 106, 0.16), rgba(0, 0, 0, 0.2));
+    background: radial-gradient(circle at center, rgba(216, 195, 106, 0.16), rgba(0, 0, 0, 0.2));
 }
 
 .team-photo img {
@@ -749,7 +762,7 @@ button:focus-visible {
     inset: 0;
     pointer-events: none;
     background:
-        radial-gradient(circle at 72% 42%, rgba(226, 201, 106, 0.18), transparent 34%),
+        radial-gradient(circle at 72% 42%, rgba(216, 195, 106, 0.18), transparent 34%),
         linear-gradient(90deg, rgba(3, 3, 3, 0.88), rgba(3, 3, 3, 0.18) 48%, rgba(3, 3, 3, 0.76)),
         linear-gradient(180deg, rgba(3, 3, 3, 0.42), transparent 42%, rgba(3, 3, 3, 0.72));
 }
@@ -760,7 +773,7 @@ button:focus-visible {
     right: clamp(22px, 8vw, 120px);
     bottom: 34px;
     height: 2px;
-    background: rgba(245, 241, 232, 0.18);
+    background: rgba(246, 242, 232, 0.18);
     z-index: 3;
 }
 
@@ -769,7 +782,7 @@ button:focus-visible {
     width: calc(var(--scroll-progress, 0) * 100%);
     height: 100%;
     background: linear-gradient(90deg, var(--cool-color), var(--accent-strong));
-    box-shadow: 0 0 22px rgba(226, 201, 106, 0.4);
+    box-shadow: 0 0 22px rgba(216, 195, 106, 0.4);
 }
 
 .scroll-rail {
@@ -821,7 +834,7 @@ button:focus-visible {
     color: var(--muted-color);
     font-size: 1.18rem;
     padding: 20px 22px;
-    border: 1px solid rgba(245, 241, 232, 0.12);
+    border: 1px solid rgba(246, 242, 232, 0.12);
     border-radius: 8px;
     background: rgba(255, 255, 255, 0.055);
     backdrop-filter: blur(22px);
@@ -867,7 +880,7 @@ button:focus-visible {
     z-index: 3;
     max-width: 330px;
     padding: 24px;
-    border: 1px solid rgba(245, 241, 232, 0.14);
+    border: 1px solid rgba(246, 242, 232, 0.14);
     border-radius: 8px;
     background: rgba(7, 7, 6, 0.72);
     backdrop-filter: blur(24px);
@@ -887,7 +900,7 @@ button:focus-visible {
 .review-stars {
     color: var(--accent-strong);
     letter-spacing: 0.08em;
-    text-shadow: 0 0 22px rgba(226, 201, 106, 0.28);
+    text-shadow: 0 0 22px rgba(216, 195, 106, 0.28);
 }
 
 .stars {
@@ -907,7 +920,7 @@ button:focus-visible {
     color: var(--accent-strong);
     font-size: 0.9rem;
     font-weight: 800;
-    text-decoration-color: rgba(226, 201, 106, 0.4);
+    text-decoration-color: rgba(216, 195, 106, 0.4);
     text-underline-offset: 6px;
 }
 
@@ -952,7 +965,7 @@ button:focus-visible {
     width: 180px;
     height: 100%;
     pointer-events: none;
-    background: radial-gradient(circle at top right, rgba(226, 201, 106, 0.16), transparent 58%);
+    background: radial-gradient(circle at top right, rgba(216, 195, 106, 0.16), transparent 58%);
 }
 
 .review-stars {
@@ -973,12 +986,12 @@ button:focus-visible {
 
 .google-mark {
     color: #1f1f1f;
-    background: #f5f1e8;
+    background: var(--marble-color);
 }
 
 .booksy-mark {
     color: #10100e;
-    background: #e5f15c;
+    background: #dde86a;
 }
 
 .location {
@@ -1026,7 +1039,7 @@ button:focus-visible {
     align-items: center;
     border-top: 1px solid var(--line-color);
     border-bottom: 1px solid var(--line-color);
-    background: linear-gradient(135deg, #11110f, #0b0c0b 52%, #0e1715);
+    background: linear-gradient(135deg, var(--panel-color), #0b0c0b 52%, #16110d);
 }
 
 .booking-copy p {
@@ -1036,10 +1049,30 @@ button:focus-visible {
 
 .site-footer {
     display: flex;
+    align-items: center;
     justify-content: space-between;
     gap: 24px;
     padding: 28px clamp(22px, 8vw, 120px);
     background: #070706;
+}
+
+.footer-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-brand img {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+}
+
+.footer-brand p {
+    color: var(--text-color);
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
 }
 
 .gsap-reveal {
